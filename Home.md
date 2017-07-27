@@ -1,12 +1,12 @@
-#Welcome to the ArtemisBridge wiki!
+# Welcome to the ArtemisBridge wiki!
 
-##Arduino DMX
+## Arduino DMX
 
 The following material is mostly based on "luotinen"s contribution on the [Artemis Forum](https://artemis.forumchitchat.com/post/my-dmx-rgb-strip-for-ultra-cheap-6467023?highlight=arduino+dmx&trail=60)
 
 * The Arduino used for this project: [https://www.sparkfun.com/products/13975](https://www.sparkfun.com/products/13975)
 * FTDI driver used: [http://www.ftdichip.com/Drivers/VCP.htm](http://www.ftdichip.com/Drivers/VCP.htm)
 
-##Arduino custome bridge build with Arduino
+## Arduino custome bridge build with Arduino
 
 
