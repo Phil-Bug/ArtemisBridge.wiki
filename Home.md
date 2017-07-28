@@ -1,4 +1,8 @@
 # Welcome to my Custom Artemis Bridge Build wiki
+
+Everything build is based or influenced on ideas and projects contributed on the [Artemis Forum](https://artemis.forumchitchat.com/?forum=309503).
+Many thanks to all that shared their ideas and work on that forum.
+
 ![Artemis bridge](http://files.websitetoolbox.com/145634/3455480)
 
 ## Arduino DMX
