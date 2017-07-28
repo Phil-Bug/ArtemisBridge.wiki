@@ -1,4 +1,4 @@
-# Welcome to my Custom Artemis Bridge Build wiki!
+# Welcome to my Custom Artemis Bridge Build wiki
 
 ## Arduino DMX
 
