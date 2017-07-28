@@ -16,7 +16,7 @@ The following material is mostly based on "luotinen"s contribution on the [Artem
 
 The following material was inspired by all the custom bridge build projects discussed on the Artemis [LBE and Custom bridge build forum](https://artemis.forumchitchat.com/?forum=309503)
 ### Materials
-* Console cases: 2 lack tables from Ikea each
+* Console cases: 2 lack tables from Ikea for each console 
 * Console stands: 4 lack table feet
 * Buttons: arcade buttons from [Arcade World UK](https://www.arcadeworlduk.com/)
 * Screens: elo and 3m touch screens (ebay)
