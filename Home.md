@@ -1,4 +1,4 @@
-# Welcome to my Custome Artemis Bridge Build wiki!
+# Welcome to my Custom Artemis Bridge Build wiki!
 
 ## Arduino DMX
 
@@ -7,18 +7,19 @@ The following material is mostly based on "luotinen"s contribution on the [Artem
 ### Materials
 * The Arduino used for this project: [https://www.sparkfun.com/products/13975](https://www.sparkfun.com/products/13975)
 * FTDI driver used: [http://www.ftdichip.com/Drivers/VCP.htm](http://www.ftdichip.com/Drivers/VCP.htm)
-* LEDs: 2 sets of "dum" LED stripes (single color per SMD + RGB color per SMD)
+* LEDs: 2 sets of "dumb" LED stripes (single colour per SMD + RGB colour per SMD)
 ### Arduino code
 * [My DmxSerialRecv2strips](https://github.com/Phil-Bug/ArtemisBridge/tree/master/DmxSerialRecv2strips_my)
 
 
-## Arduino custome bridge build with Arduino
+## Arduino custom bridge build with Arduino
 
+The following material was inspired by all the custom bridge build projects discussed on the Artemis [LBE and Custom bridge build forum](https://artemis.forumchitchat.com/?forum=309503)
 ### Materials
-* console cases: 2 lack tables from Ikea each
-* console stands: 4 lack table feet
-* buttons: arcade buttons from [Arcade World UK](https://www.arcadeworlduk.com/)
-* screens: elo and 3m touch screens (ebay)
+* Console cases: 2 lack tables from Ikea each
+* Console stands: 4 lack table feet
+* Buttons: arcade buttons from [Arcade World UK](https://www.arcadeworlduk.com/)
+* Screens: elo and 3m touch screens (ebay)
 * PCs: mini PCs (ebay) - all in one PC with touch screen is actually the best choice
 ### Arduino Code
 * [Weapons](https://github.com/Phil-Bug/ArtemisBridge/tree/master/keyboard_weapon_v4)
